@@ -1,0 +1,5 @@
+kind: AppStack
+billingPlan: GROW # Ensure you are on a paid tier if increasing resources
+runConfig:
+  cpu: 2
+  memoryMiB: 4096
